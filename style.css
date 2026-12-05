@@ -973,7 +973,7 @@ button, .btn {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
-    align-items: stretch;
+    align-items: start;
 }
 
 /* CARD */
@@ -1344,4 +1344,47 @@ button, .btn {
     .contact-links {
         gap: 18px;
     }
+}
+
+/* CERTIFICATE GRID FIX */
+.certifications .certificates-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-flow: row;
+    align-items: start;
+    width: 100%;
+}
+
+.certifications .certificate-card {
+    grid-column: span 1 !important;
+    grid-row: auto !important;
+    width: 100%;
+    min-width: 0;
+    align-self: start;
+}
+
+.certifications .certificate-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .certifications .certificates-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+/* FORCE CERTIFICATES INTO 2 COLUMNS */
+.certificates-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 24px !important;
+}
+
+.certificates-grid .certificate-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+    justify-self: stretch !important;
 }
