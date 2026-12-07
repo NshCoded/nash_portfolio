@@ -1346,7 +1346,7 @@ button, .btn {
     }
 }
 
-/* CERTIFICATE GRID FIX */
+/* CERTIFICATE GRID ADJUSTMENTS, COLUMNS */
 .certifications .certificates-grid {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -1374,7 +1374,9 @@ button, .btn {
         grid-template-columns: 1fr !important;
     }
 }
-/* FORCE CERTIFICATES INTO 2 COLUMNS */
+
+
+
 .certificates-grid {
     display: grid !important;
     grid-template-columns: repeat(2, 1fr) !important;
